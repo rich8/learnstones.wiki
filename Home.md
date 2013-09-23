@@ -12,7 +12,8 @@ Road map
 - v 0.24 ?
 - v 0.23 
 
-Server side storage of student progress (no separate classes)
-student create and view wp-post/s linked to individual stones
-creation of classes
+Features List
+- Server side storage of student progress (no separate classes)
+- student create and view wp-post/s linked to individual stones
+- creation of classes
 
