@@ -1,0 +1,17 @@
+###[post-forking](http://wordpress.org/plugins/post-forking/)
+Looks interesting
+
+###[user-submitted-posts](http://wordpress.org/plugins/user-submitted-posts/) and [(author's site)](http://perishablepress.com/user-submitted-posts/)
+To allow students to submit a post 
+
+- to the teacher blog/lesson, public - don't force login, student writes own name? 
+- to the student's own account? require login using [this method ](http://wp-mix.com/require-user-login-any-plugin/) which adds code into the themes' functions.php
+- using category or tag to gather stone reference, and the class
+
+Testing with 3.6.1 (not supported? - support reportedly upto 3.5.2 but no mention on [Wordpress.org](http://wordpress.org/support/plugin/user-submitted-posts) that 3.6 is failing) 
+
+- User name isn't being recorded on the page
+- login isn't being forced
+
+
+
