@@ -1,5 +1,4 @@
 
-
 ###[user-submitted-posts](http://wordpress.org/plugins/user-submitted-posts/) and [(author's site)](http://perishablepress.com/user-submitted-posts/)
 To allow students to submit a post 
 
@@ -18,3 +17,8 @@ Looks interesting
 
 ###[revision-control](http://wordpress.org/plugins/revision-control/)
 Wonder if this will play ok with post forking
+
+###[shortcoder](http://wordpress.org/plugins/shortcoder/)
+
+- would allow you to have a button for adding a Student Submission [user-submitted-post] and options eg. force login.
+- easy linking of youtube videos eg. [sc youtube="add-video-id-here"] or via a button
